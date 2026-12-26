@@ -1,83 +1,82 @@
-Alireza Hajati
-Developer · WordPress web designer · Content creator — based in Tehran, Iran. Studying mathematics.
+<div align="center">
 
-I build open-source apps that bring AI into everyday tools, design WordPress and WooCommerce sites for businesses, and make photo and video content that sells. I work closely with Claude on my newer projects.
+# Hi, I'm Alireza 👋
 
-Hire me on Ponisha · Telegram · Instagram · rewearr.shop
+**I build open-source AI apps for Linux, Android and iPhone, and WordPress stores for businesses.**
 
-What I do
-🤖 AI apps
-Open-source apps for Linux, Android and iPhone that put Claude, ChatGPT and Gemini inside the tools people already use.
+Tehran, Iran · Studying mathematics · Building with Claude
 
-🌐 Websites
-Online stores and business sites with WordPress, WooCommerce and Elementor Pro: mobile-first, fast, with technical SEO. Custom PHP plugins when a site needs something new.
+[![Ponisha](https://img.shields.io/badge/Hire_me-Ponisha-1f6feb?style=flat-square)](https://ponisha.ir/profile/aliihjt)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-alirezahajati-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/alirezahajati)
 
-🎬 Content
-Product photography, filming and editing (Adobe Premiere Pro), Reels and short videos from idea to final cut, and Instagram/Telegram page management.
+</div>
 
-Experience
-Founder — REWEAR · streetwear clothing brand · Jul 2026 – now
+---
 
-Designed and built the online store with WordPress, WooCommerce and Elementor Pro: modern minimal UI, fully responsive, product categories and custom shop pages.
-Shoot the product photos (on location, day and night), film and edit the brand videos.
-Run the brand's Instagram and Telegram channels.
-Web designer — SAA1LB · May 2026 – now
+## 🚀 Featured projects
 
-Designed and built the site from scratch with WordPress and Elementor Pro: UI/UX, responsive layout, speed optimization, technical SEO, forms and security.
-Co-host and short-form content — Tik Talk video podcast
+| Project | What it does | Try it |
+|---|---|---|
+| 🐧 **[4lii OS](https://github.com/aliihjt/ai-workspace)** | A free desktop with its own look and Claude built in. Installs on top of Zorin OS 18 and can be undone. | [Website](https://aliihjt.github.io/ai-workspace/) |
+| 📖 **[AI Reader](https://github.com/aliihjt/ai-reader)** | A calm PDF and EPUB reader with an AI reading helper (Claude, ChatGPT, Gemini). English and Persian. | [Web app](https://aliihjt.github.io/ai-reader/) · [Android](https://github.com/aliihjt/ai-reader/releases/tag/latest-apk) |
+| 📺 **[4lii TV](https://github.com/aliihjt/4lii-tv)** | Free apps that give old LG webOS TVs a second life: player, files, Persian calendar, weather and more. | [Repo](https://github.com/aliihjt/4lii-tv) |
+| 📱 **[Fedora Pad](https://github.com/aliihjt/Android-as-ubuntu-keyboard)** | An Android tablet as a second screen, keyboard and trackpad for a Linux laptop, over one USB-C cable. | [APK](https://github.com/aliihjt/Android-as-ubuntu-keyboard/releases/tag/latest-apk) |
+| 🛍️ **[Iran Shop Toolkit](https://github.com/aliihjt/iran-shop-toolkit)** | WooCommerce plugin for Iranian shops: size guides, order-by-message buttons, Persian digits, Jalali dates. | [Releases](https://github.com/aliihjt/iran-shop-toolkit/releases/latest) |
+| 🧠 **[AI Bridge](https://github.com/aliihjt/ai-bridge)** | Shared memory for Claude and ChatGPT, as a free MCP server on Cloudflare Workers. | [Repo](https://github.com/aliihjt/ai-bridge) |
 
-Co-hosted the show and cut its episodes into vertical clips.
-Most-viewed short: 245K views. Episode 1: about 19K views on YouTube.
-Site support — lashpro.ir · Sep 2025 – Mar 2026
+<details>
+<summary><b>More projects</b></summary>
 
-Product uploads, stock and order management, content, technical fixes, SEO ranking, speed and mobile checks.
-Product photographer — clothing stores · freelance
+- 🎮 **[DS4 Lab](https://github.com/aliihjt/ds4-lab-)**: tests a PS4 controller for stick drift and dead zones in the browser. [Open it](https://aliihjt.github.io/ds4-lab-/)
+- 🌐 **[OpenWrt Mi 4A VPN router](https://github.com/aliihjt/openwrt-mi4a-gigabit-vpn)**: split-tunnel VPN router with a self-healing failover watchdog.
+- 🧩 **[30 CSS snippets for Elementor](https://github.com/aliihjt/30-custom-css-for-elementor)** · **[myCRED points admin page](https://github.com/aliihjt/myCRED-Add-Points-Admin-Page)**
+- 🐍 Python: [AI music recommendation](https://github.com/aliihjt/AI-Based-Music-Recommendation) · [YouTube title helper](https://github.com/aliihjt/Youtube-Helper) · [QR code generator](https://github.com/aliihjt/QR-Code-Generator-Streamlit-App)
 
-Product photos and content for other clothing shops' sales channels.
-Founder — Agentune · 2026
+</details>
 
-A Persian store for ready-made Claude and ChatGPT skills that turn a business owner's own AI into a work assistant. Built on WordPress and WooCommerce.
-Open-source projects
-🐧 AI Workspace
-Claude built into the Zorin OS desktop. Hold the Windows key, talk, and let go to get an answer. Voice typing anywhere, reminders, screen understanding, PC health check.
+---
 
-Download
+## 🛠️ What I do
 
-📖 AI Reader
-A calm PDF and EPUB reader with an AI reading helper, for Android and iPhone. Hands questions to Claude, ChatGPT or Gemini with no API key. English and Persian.
+- **AI apps:** open-source tools that put Claude, ChatGPT and Gemini inside the apps people already use.
+- **Websites:** WordPress, WooCommerce and Elementor Pro stores. Mobile-first, fast, technical SEO, custom PHP plugins.
+- **Content:** product photography, filming and editing in Premiere Pro, Reels and short videos.
 
-Web app · Android
+## 💼 Experience
 
-📱 Fedora Pad
-Turns an Android tablet into a second screen, keyboard and trackpad for a Linux laptop, over one USB-C cable.
+- **Founder, [REWEAR](https://rewearr.shop)** · streetwear brand · Jul 2026 to now. Built the WooCommerce store, shoot the photos and videos, run Instagram and Telegram.
+- **Web designer, SAA1LB** · May 2026 to now. Built the site from scratch with WordPress and Elementor Pro.
+- **Founder, Agentune** · 2026. A Persian store for ready-made Claude and ChatGPT skills.
+- **Co-host, Tik Talk video podcast.** Most-viewed short: 245K views.
+- **Site support, lashpro.ir** · Sep 2025 to Mar 2026.
 
-🧠 AI Bridge
-Shared memory for Claude and ChatGPT, running free on Cloudflare (MCP server).
+## 🧰 Tech
 
-🎮 DS4 Lab
-Tests a PS4 controller for stick drift and dead zones in the browser, and helps plan button layouts.
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
-🧩 WordPress
-30 CSS snippets for Elementor · myCRED points admin page, a plugin for giving points to many users at once
+**Also:** MCP servers · GNOME Shell extensions · PWAs · NumPy · Pandas · web scraping · Premiere Pro
 
-Python: AI music recommendation (Spotify, mood-based) · YouTube title helper · QR code generator (Streamlit)
+**Languages:** Persian (native) · English
 
-Skills
-Languages	JavaScript · PHP · Python · Java · HTML · CSS
-Web	WordPress · WooCommerce · Elementor Pro · custom plugins (hooks, WP database API) · responsive design · technical SEO
-AI	Claude · ChatGPT · Gemini · MCP servers · Claude skills and prompts · local speech-to-text (Whisper)
-Platforms	Linux (Zorin, Fedora) · GNOME Shell extensions · Android · PWAs · GitHub Actions · Cloudflare Workers
-Data	NumPy · Pandas · Matplotlib · web scraping
-Content	Product photography · video filming · Adobe Premiere Pro · Reels and short-form · Instagram growth · sales-focused content
-Languages spoken	Persian (native) · English
-Education
-Mathematics — currently studying
-Advanced Python — Tehran Technical Complex (Saadat Abad) · OOP, data structures and algorithms, NumPy, Pandas, Matplotlib
-Complete PHP course — SabzLearn · WordPress plugin development
-Web design with HTML and CSS — Faradars · Flexbox, Grid, responsive layout
-WordPress, Elementor and WooCommerce — self-taught through specialised courses
-Work with me
-Open to part-time roles and project work: a website, an online store, a content package for a shop, or a custom AI tool.
+## 🎓 Education
 
-📩 Ponisha · Telegram · Instagram
+Mathematics (studying now) · Advanced Python, Tehran Technical Complex · PHP and WordPress plugin development, SabzLearn · HTML and CSS, Faradars
 
+---
+
+<div align="center">
+
+**Open to part-time roles and project work:** a website, an online store, a content package or a custom AI tool.
+[Hire me on Ponisha](https://ponisha.ir/profile/aliihjt)
+
+</div>
