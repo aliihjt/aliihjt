@@ -6,7 +6,7 @@
 
 Tehran, Iran · Studying mathematics · Building with Claude
 
-[![Ponisha](https://img.shields.io/badge/Hire_me-Ponisha-1f6feb?style=flat-square)](https://ponisha.ir/profile/aliihjt)
+[![Hire me on Telegram](https://img.shields.io/badge/Hire_me-Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/aliihjt)
 
 <a href="https://www.buymeacoffee.com/4liihjt"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="45"></a>
 
@@ -78,6 +78,6 @@ Mathematics (studying now) · Advanced Python, Tehran Technical Complex · PHP a
 <div align="center">
 
 **Open to part-time roles and project work:** a website, an online store, a content package or a custom AI tool.
-[Hire me on Ponisha](https://ponisha.ir/profile/aliihjt)
+[Hire me on Telegram: @aliihjt](https://t.me/aliihjt)
 
 </div>
