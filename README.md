@@ -9,6 +9,8 @@ Tehran, Iran · Studying mathematics · Building with Claude
 [![Ponisha](https://img.shields.io/badge/Hire_me-Ponisha-1f6feb?style=flat-square)](https://ponisha.ir/profile/aliihjt)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-alirezahajati-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/alirezahajati)
 
+<a href="https://www.buymeacoffee.com/4liihjt"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="45"></a>
+
 </div>
 
 ---
