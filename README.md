@@ -8,7 +8,7 @@ Tehran, Iran · Studying mathematics · Building with Claude
 
 [![Hire me on Telegram](https://img.shields.io/badge/Hire_me-Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/aliihjt)
 
-<a href="https://www.buymeacoffee.com/4liihjt"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="45"></a>
+<a href="https://nowpayments.io/donation/aliihjt"><img src="https://img.shields.io/badge/Donate_with-crypto-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white" alt="Donate with crypto" height="35"></a>
 
 </div>
 
