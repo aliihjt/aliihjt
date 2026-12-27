@@ -14,26 +14,55 @@ Tehran, Iran · Studying mathematics · Building with Claude
 
 ---
 
-## 🚀 Featured projects
+## 🚀 Projects
+
+[4lii family](#-the-4lii-family) · [AI apps](#-ai-apps) · [WordPress and shops](#%EF%B8%8F-wordpress-and-online-shops) · [Hardware and network](#-hardware-and-network) · [Small web and Python projects](#-small-web-and-python-projects)
+
+### 🐧 The 4lii family
+
+One idea on every screen: a calm look, Persian support, and old devices put to work again.
 
 | Project | What it does | Try it |
 |---|---|---|
-| 🐧 **[4lii OS](https://github.com/aliihjt/ai-workspace)** | A free desktop with its own look and Claude built in. Installs on top of Zorin OS 18 and can be undone. | [Website](https://aliihjt.github.io/ai-workspace/) |
-| 📖 **[AI Reader](https://github.com/aliihjt/ai-reader)** | A calm PDF and EPUB reader with an AI reading helper (Claude, ChatGPT, Gemini). English and Persian. | [Web app](https://aliihjt.github.io/ai-reader/) · [Android](https://github.com/aliihjt/ai-reader/releases/tag/latest-apk) |
-| 📺 **[4lii TV](https://github.com/aliihjt/4lii-tv)** | Free apps that give old LG webOS TVs a second life: player, files, Persian calendar, weather and more. | [Repo](https://github.com/aliihjt/4lii-tv) |
-| 📱 **[Fedora Pad](https://github.com/aliihjt/Android-as-ubuntu-keyboard)** | An Android tablet as a second screen, keyboard and trackpad for a Linux laptop, over one USB-C cable. | [APK](https://github.com/aliihjt/Android-as-ubuntu-keyboard/releases/tag/latest-apk) |
-| 🛍️ **[Iran Shop Toolkit](https://github.com/aliihjt/iran-shop-toolkit)** | WooCommerce plugin for Iranian shops: size guides, order-by-message buttons, Persian digits, Jalali dates. | [Releases](https://github.com/aliihjt/iran-shop-toolkit/releases/latest) |
-| 🧠 **[AI Bridge](https://github.com/aliihjt/ai-bridge)** | Shared memory for Claude and ChatGPT, as a free MCP server on Cloudflare Workers. | [Repo](https://github.com/aliihjt/ai-bridge) |
+| **[4lii OS](https://github.com/aliihjt/ai-workspace)** | A free desktop with its own look and Claude built in, on top of Zorin OS 18. | [Website](https://aliihjt.github.io/ai-workspace/) |
+| **[4lii-OS For Chrome](https://github.com/aliihjt/4lii-OS-For-Chrome)** | The Claude side panel and start page of 4lii OS, as a Chrome extension. | [Download](https://github.com/aliihjt/4lii-OS-For-Chrome/releases/latest) |
+| **[4lii Pad](https://github.com/aliihjt/phonebox)** | An old Android phone as a desk panel for your computer, with Persian. Based on [PhoneBox](https://github.com/ersinkoc/phonebox) by Ersin KOÇ. | [Repo](https://github.com/aliihjt/phonebox) |
+| **[4lii TV](https://github.com/aliihjt/4lii-tv)** | Free apps that give old LG webOS TVs a second life: player, files, Persian calendar, weather and more. | [Repo](https://github.com/aliihjt/4lii-tv) |
+| **[Fedora Pad](https://github.com/aliihjt/Android-as-ubuntu-keyboard)** | An Android tablet as a second screen, keyboard and trackpad for a Linux laptop, over one USB-C cable. | [APK](https://github.com/aliihjt/Android-as-ubuntu-keyboard/releases/tag/latest-apk) |
 
-<details>
-<summary><b>More projects</b></summary>
+### 🧠 AI apps
 
-- 🎮 **[DS4 Lab](https://github.com/aliihjt/ds4-lab-)**: tests a PS4 controller for stick drift and dead zones in the browser. [Open it](https://aliihjt.github.io/ds4-lab-/)
-- 🌐 **[OpenWrt Mi 4A VPN router](https://github.com/aliihjt/openwrt-mi4a-gigabit-vpn)**: split-tunnel VPN router with a self-healing failover watchdog.
-- 🧩 **[30 CSS snippets for Elementor](https://github.com/aliihjt/30-custom-css-for-elementor)** · **[myCRED points admin page](https://github.com/aliihjt/myCRED-Add-Points-Admin-Page)**
-- 🐍 Python: [AI music recommendation](https://github.com/aliihjt/AI-Based-Music-Recommendation) · [YouTube title helper](https://github.com/aliihjt/Youtube-Helper) · [QR code generator](https://github.com/aliihjt/QR-Code-Generator-Streamlit-App)
+Claude, ChatGPT and Gemini inside everyday tools, with your own account and no API key.
 
-</details>
+| Project | What it does | Try it |
+|---|---|---|
+| **[AI Reader](https://github.com/aliihjt/ai-reader)** | A calm PDF and EPUB reader with an AI reading helper, in English and Persian. It began as the book reader of [Fedora Pad](https://github.com/aliihjt/Android-as-ubuntu-keyboard). | [Web app](https://aliihjt.github.io/ai-reader/) · [Android](https://github.com/aliihjt/ai-reader/releases/latest) |
+| **[AI Bridge](https://github.com/aliihjt/ai-bridge)** | Shared memory for Claude and ChatGPT, as a free MCP server on Cloudflare Workers. [4lii OS](https://github.com/aliihjt/ai-workspace) can use it too. | [Repo](https://github.com/aliihjt/ai-bridge) |
+
+### 🛍️ WordPress and online shops
+
+Tools from building real stores.
+
+- **[Iran Shop Toolkit](https://github.com/aliihjt/iran-shop-toolkit)**: a WooCommerce plugin for Iranian shops with size guides, order-by-message buttons, Persian digits and Jalali dates. [Download](https://github.com/aliihjt/iran-shop-toolkit/releases/latest)
+- **[myCRED points admin page](https://github.com/aliihjt/myCRED-Add-Points-Admin-Page)**: gives points to many WordPress users at once.
+- **[30 CSS snippets for Elementor](https://github.com/aliihjt/30-custom-css-for-elementor)**: buttons, cards and effects to copy and paste.
+
+### 🎮 Hardware and network
+
+Getting more out of devices you already own.
+
+- **[DS4 Lab](https://github.com/aliihjt/ds4-lab-)**: tests a PS4 controller for stick drift and dead zones in the browser. [Open it](https://aliihjt.github.io/ds4-lab-/)
+- **[OpenWrt Mi 4A VPN router](https://github.com/aliihjt/openwrt-mi4a-gigabit-vpn)**: a split-tunnel VPN router with a self-healing failover watchdog.
+
+### 🐍 Small web and Python projects
+
+Smaller things I made while learning.
+
+- **[AI music recommendation](https://github.com/aliihjt/AI-Based-Music-Recommendation)**: makes a Spotify playlist for your mood.
+- **[YouTube title helper](https://github.com/aliihjt/Youtube-Helper)**: turns trending titles into new title ideas.
+- **[QR code generator](https://github.com/aliihjt/QR-Code-Generator-Streamlit-App)**: a QR code from any text or link. [Open it](https://web-qr-code-generator-app.streamlit.app/)
+- **[Personal journal](https://github.com/aliihjt/personal-journal)**: a diary in the browser with mood and music of the day.
+- **[Google home page](https://github.com/aliihjt/Google-HomePage)**: an extension that makes Google the new tab page in Edge.
 
 ---
 
