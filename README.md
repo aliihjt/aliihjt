@@ -16,19 +16,7 @@ Tehran, Iran · Studying mathematics · Building with Claude
 
 ## 🚀 Projects
 
-[4lii family](#-the-4lii-family) · [AI apps](#-ai-apps) · [WordPress and shops](#%EF%B8%8F-wordpress-and-online-shops) · [Hardware and network](#-hardware-and-network) · [Small web and Python projects](#-small-web-and-python-projects)
-
-### 🐧 The 4lii family
-
-One idea on every screen: a calm look, Persian support, and old devices put to work again.
-
-| Project | What it does | Try it |
-|---|---|---|
-| **[4lii OS](https://github.com/aliihjt/ai-workspace)** | A free desktop with its own look and Claude built in, on top of Zorin OS 18. | [Website](https://aliihjt.github.io/ai-workspace/) |
-| **[4lii-OS For Chrome](https://github.com/aliihjt/4lii-OS-For-Chrome)** | The Claude side panel and start page of 4lii OS, as a Chrome extension. | [Download](https://github.com/aliihjt/4lii-OS-For-Chrome/releases/latest) |
-| **[4lii Pad](https://github.com/aliihjt/phonebox)** | An old Android phone as a desk panel for your computer, with Persian. Based on [PhoneBox](https://github.com/ersinkoc/phonebox) by Ersin KOÇ. | [Repo](https://github.com/aliihjt/phonebox) |
-| **[4lii TV](https://github.com/aliihjt/4lii-tv)** | Free apps that give old LG webOS TVs a second life: player, files, Persian calendar, weather and more. | [Repo](https://github.com/aliihjt/4lii-tv) |
-| **[Fedora Pad](https://github.com/aliihjt/Android-as-ubuntu-keyboard)** | An Android tablet as a second screen, keyboard and trackpad for a Linux laptop, over one USB-C cable. | [APK](https://github.com/aliihjt/Android-as-ubuntu-keyboard/releases/tag/latest-apk) |
+[AI apps](#-ai-apps) · [4lii family](#-the-4lii-family) · [WordPress and shops](#%EF%B8%8F-wordpress-and-online-shops) · [Hardware and network](#-hardware-and-network) · [Small web and Python projects](#-small-web-and-python-projects)
 
 ### 🧠 AI apps
 
@@ -38,6 +26,18 @@ Claude, ChatGPT and Gemini inside everyday tools, with your own account and no A
 |---|---|---|
 | **[AI Reader](https://github.com/aliihjt/ai-reader)** | A calm PDF and EPUB reader with an AI reading helper, in English and Persian. It began as the book reader of [Fedora Pad](https://github.com/aliihjt/Android-as-ubuntu-keyboard). | [Web app](https://aliihjt.github.io/ai-reader/) · [Android](https://github.com/aliihjt/ai-reader/releases/latest) |
 | **[AI Bridge](https://github.com/aliihjt/ai-bridge)** | Shared memory for Claude and ChatGPT, as a free MCP server on Cloudflare Workers. [4lii OS](https://github.com/aliihjt/ai-workspace) can use it too. | [Repo](https://github.com/aliihjt/ai-bridge) |
+
+### 🐧 The 4lii family
+
+One idea on every screen: a calm look, Persian support, and old devices put to work again.
+
+| Project | What it does | Try it |
+|---|---|---|
+| **[4lii OS](https://github.com/aliihjt/ai-workspace)** | A free desktop with its own look and Claude built in, on top of Zorin OS 18. | [Website](https://aliihjt.github.io/ai-workspace/) |
+| **[4lii-OS For Chrome](https://github.com/aliihjt/4lii-OS-For-Chrome)** | The Claude side panel and start page of 4lii OS, as a Chrome extension. | [Download](https://github.com/aliihjt/4lii-OS-For-Chrome/releases/latest) |
+| **[4lii Pad](https://github.com/aliihjt/4lii-pad)** | An old Android phone as a desk panel for your computer, with Persian. Based on [PhoneBox](https://github.com/ersinkoc/phonebox) by Ersin KOÇ. | [Repo](https://github.com/aliihjt/4lii-pad) |
+| **[4lii TV](https://github.com/aliihjt/4lii-tv)** | Free apps that give old LG webOS TVs a second life: player, files, Persian calendar, weather and more. | [Repo](https://github.com/aliihjt/4lii-tv) |
+| **[Fedora Pad](https://github.com/aliihjt/Android-as-ubuntu-keyboard)** | An Android tablet as a second screen, keyboard and trackpad for a Linux laptop, over one USB-C cable. | [APK](https://github.com/aliihjt/Android-as-ubuntu-keyboard/releases/tag/latest-apk) |
 
 ### 🛍️ WordPress and online shops
 
