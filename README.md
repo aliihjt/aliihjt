@@ -14,6 +14,14 @@ Tehran, Iran · Studying mathematics · Building with Claude
 
 ---
 
+## ✨ New: 4lii Studio
+
+<a href="https://aliihjt.github.io/What-is-4lii-studio/"><img src="https://raw.githubusercontent.com/aliihjt/What-is-4lii-studio/main/images/grid.jpg" alt="Product photos made with 4lii Studio"></a>
+
+**[4lii Studio](https://aliihjt.github.io/What-is-4lii-studio/)** is a product-photo app for online sellers on Instagram, Telegram, Divar and Basalam. Take a photo anywhere and tap ✨: the product gets a clean backdrop, a soft shadow and fixed light, and its real colour never changes. It runs on the phone, with no server, no account and no ads, and it has an AI sales helper for customer messages. Coming soon to Cafe Bazaar and Myket.
+
+[🌐 Website](https://aliihjt.github.io/What-is-4lii-studio/) · [Before and after](https://github.com/aliihjt/What-is-4lii-studio)
+
 ## 🚀 Projects
 
 [AI apps](#-ai-apps) · [4lii family](#-the-4lii-family) · [WordPress and shops](#%EF%B8%8F-wordpress-and-online-shops) · [Hardware and network](#-hardware-and-network) · [Small web and Python projects](#-small-web-and-python-projects)
@@ -33,6 +41,7 @@ One idea on every screen: a calm look, Persian support, and old devices put to w
 
 | Project | What it does | Try it |
 |---|---|---|
+| **[4lii Studio](https://github.com/aliihjt/What-is-4lii-studio)** | Shop-ready product photos with one tap, for Iranian online sellers. On the phone, no account, no ads. | [Website](https://aliihjt.github.io/What-is-4lii-studio/) |
 | **[4lii OS](https://github.com/aliihjt/ai-workspace)** | A free desktop with its own look and Claude built in, on top of Zorin OS 18. | [Website](https://aliihjt.github.io/ai-workspace/) |
 | **[4lii-OS For Chrome](https://github.com/aliihjt/4lii-OS-For-Chrome)** | The Claude side panel and start page of 4lii OS, as a Chrome extension. | [Download](https://github.com/aliihjt/4lii-OS-For-Chrome/releases/latest) |
 | **[4lii Pad](https://github.com/aliihjt/4lii-pad)** | An old Android phone as a desk panel for your computer, with Persian. Based on [PhoneBox](https://github.com/ersinkoc/phonebox) by Ersin KOÇ. | [Repo](https://github.com/aliihjt/4lii-pad) |
